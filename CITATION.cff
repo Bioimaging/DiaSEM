@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "DiaSEM: Automated Fiber Diameter Measurement for Microscopy Images"
+abstract: >
+  DiaSEM is a MATLAB toolbox for automated fiber diameter measurement in 2-D
+  grayscale microscopy images. It implements two independent width-estimation
+  strategies: skeleton-based local width mapping via the Euclidean distance
+  transform, and morphological granulometry. A batch pipeline processes entire
+  folder trees of TIF images, exports per-image statistics to Excel, and
+  generates diagnostic figures.
+authors:
+  - family-names: Liaudet
+    given-names: Nicolas
+    affiliation: "Bioimaging Core Facility, University of Geneva (UNIGE)"
+    website: "https://www.unige.ch/medecine/bioimaging/en/bioimaging-core-facility/"
+version: "1.0.0"
+date-released: "2024-08-13"
+license: BSD-2-Clause
+repository-code: "https://github.com/Bioimaging/DiaSEM"
+keywords:
+  - MATLAB
+  - fiber diameter
+  - image analysis
+  - morphological granulometry
+  - skeleton
+  - electron microscopy
+  - bioimaging

@@ -1,0 +1,28 @@
+# MATLAB generated files
+*.asv
+*.m~
+*.mex*
+*.mlapp
+*.autosave
+slprj/
+sccprj/
+codegen/
+
+# Simulink cache
+*.slxc
+
+# Large output files (do not version result archives)
+Results.mat
+Results.xlsx
+*_fiber.png
+
+# macOS metadata
+.DS_Store
+__MACOSX/
+
+# Windows thumbnail cache
+Thumbs.db
+
+# Editor swap files
+*.swp
+*.swo
